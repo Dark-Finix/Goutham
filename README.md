@@ -2,58 +2,77 @@
 
 # Goutham SR
 
-### Cybersecurity Analyst · Penetration Testing Trainee
+### Cybersecurity Analyst · Penetration Tester
 
-**Exploring vulnerabilities. Strengthening defenses. Building security tools.**
+**VAPT · Web Application Security · Threat Detection · Digital Forensics**
 
-📍 Kozhikode, Kerala, India
+Kozhikode, Kerala, India
 
-![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-111827?style=for-the-badge&logo=target&logoColor=white)
-![VAPT](https://img.shields.io/badge/Security-VAPT-7c3aed?style=for-the-badge)
-![Python](https://img.shields.io/badge/Code-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+[![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Analyst-0f766e?style=for-the-badge&logo=shield&logoColor=white)](#)
+[![Penetration Testing](https://img.shields.io/badge/Penetration-Testing-7c3aed?style=for-the-badge&logo=kalilinux&logoColor=white)](#)
+[![Python](https://img.shields.io/badge/Python-Skills-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
+
+📧 [gouthamsr101@gmail.com](mailto:gouthamsr101@gmail.com) · ☎️ [+91 9778733659](tel:+919778733659)
 
 </div>
 
 ---
 
-## About Me
+## 👋 About Me
 
-I’m a cybersecurity professional with a BCA background and practical training in vulnerability assessment and penetration testing (VAPT), web and network security, threat detection, incident analysis, and digital forensics. I enjoy learning through hands-on labs and CTF challenges, and building tools that make security risks easier to spot.
+Cybersecurity Analyst and Penetration Tester with hands-on experience in VAPT, Web Application Security, Incident Analysis, and Digital Forensics. BCA graduate (IoT & Ethical Hacking), proficient in Kali/Parrot Linux, Burp Suite, Metasploit, and Wazuh. Seeking a Security Analyst or Junior Penetration Tester role to apply threat detection, vulnerability assessment, and incident response expertise.
 
-## What I Work With
+## 🧰 Technical Skills
 
-| Security testing | Monitoring and analysis | Foundations |
-|:--|:--|:--|
-| Nmap · Burp Suite · Metasploit · SQLMap · MobSF | Wireshark · Wazuh · Splunk · Postman | Python · TCP/IP · Active Directory · Kali Linux · Parrot OS |
+`Penetration Testing` · `Vulnerability Assessment` · `Web Application Security`  
+`Network Security` · `Threat Detection` · `Network Traffic Analysis`  
+`Incident Analysis` · `Phishing Analysis` · `Python` · `IoT / Hardware` · `TCP/IP Networking` · `Active Directory`
 
-## Featured Projects
+## 🛠️ Tools
 
-### 📶 Wi-Fi Safety Checker
-A defensive wireless monitoring tool that helps users recognize potentially unsafe Wi-Fi conditions. It classifies untrusted networks, duplicate SSIDs, and weak signal conditions, with connection history and alerts to support monitoring and troubleshooting.
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-2E6E9E?style=flat-square)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
+![SQLMap](https://img.shields.io/badge/SQLMap-4B8BBE?style=flat-square)
+![MobSF](https://img.shields.io/badge/MobSF-263238?style=flat-square)
+![Wazuh](https://img.shields.io/badge/Wazuh-00A8E8?style=flat-square&logo=wazuh&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-### 🧪 Drope — Custom Vulnerable Lab Machine
-An intentionally vulnerable virtual machine for practicing vulnerability assessment and privilege escalation in a controlled lab environment.
+## 🚀 Projects
 
-## Experience & Training
+### 📡 Wi-Fi Safety Checker
+A defensive wireless network monitoring tool that helps users identify unusual Wi-Fi conditions and understand potential security risks. Implements risk classification and security findings to identify untrusted networks, duplicate SSIDs, and weak signal conditions. Includes connection event history and security alerts to support network monitoring and troubleshooting.
 
-**Cybersecurity Trainee · Offenso Cyber Security**
+### 🧪 Drope - Custom Vulnerable Lab Machine
+An intentionally vulnerable virtual machine designed to explore real-world vulnerability assessment and privilege escalation concepts in a controlled lab environment.
 
-Training in cybersecurity, ethical hacking, and network security fundamentals. Building practical experience with Kali Linux, Nmap, Splunk, Wazuh, and Burp Suite, while strengthening problem-solving through CTF challenges and defensive security practice.
+## 💼 Professional Experience
 
-## Education
+### Offenso Cyber Security Trainee
+
+- Undergoing professional training in cybersecurity, ethical hacking, and network security fundamentals.
+- Gaining hands-on experience with Kali Linux and cybersecurity tools such as Nmap, Splunk, Wazuh, and Burp Suite.
+- Developing practical knowledge of cybersecurity concepts, security threats, and defensive security practices.
+- Participating in Capture The Flag (CTF) challenges to strengthen analytical thinking and problem-solving skills.
+
+## 🎓 Education
 
 **Bachelor of Computer Applications (BCA)** · University of Mysore, Mysuru  
-Relevant coursework: Cybersecurity and Cloud Computing
+**2023–2026** · Relevant coursework: Cybersecurity, Cloud Computing
 
-## Certifications
+## 🏅 Certifications
 
-- 🛡️ Cisco Certified Support Technician (CCST) Cybersecurity
-- ☁️ Microsoft Certified: Azure AI Fundamentals
+- Cisco Certified Support Technician (CCST) Cybersecurity
+- Microsoft Certified: Azure AI Fundamentals
 
 ---
 
 <div align="center">
 
-*Interested in security analyst and junior penetration testing opportunities.*
+*Open to Security Analyst and Junior Penetration Tester opportunities.*
 
 </div>
+
